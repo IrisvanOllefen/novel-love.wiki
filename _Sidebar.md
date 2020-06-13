@@ -1,0 +1,7 @@
+__Frontend Assessment 1__
+
+- [Scope](https://github.com/IrisvanOllefen/novel-love/wiki/Scope)
+- [Closure](https://github.com/IrisvanOllefen/novel-love/wiki/Closure)
+- [Context](https://github.com/IrisvanOllefen/novel-love/wiki/Context)
+- [Hoisting](https://github.com/IrisvanOllefen/novel-love/wiki/Hoisting)
+- [Progressive Enhancement](https://github.com/IrisvanOllefen/novel-love/wiki/Progressive-Enhancement)
