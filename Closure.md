@@ -29,4 +29,4 @@ function func1() {
 ```
 
 ## Sources:
-[Fun Fun Function on Closures](https://www.youtube.com/watch?v=CQqwU2Ixu-U)        
+Fun Fun Function. (2015, August 3). Closures - Part 5 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=CQqwU2Ixu-U
