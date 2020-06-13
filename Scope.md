@@ -42,7 +42,7 @@ console.log(person2); // returns ERROR, person2 is not defined
 
 ### Sources
 
-[Eloquent JavaScript on Binding and Scope](https://eloquentjavascript.net/03_functions.html#h_XqQR5FlX+8)                        
-[You Don't Know JS on Global Scopes](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch4.md)                        
-[MDN on Block Scopes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/statements/block)                        
-[MDN on Function Scopes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)                 
+Haverbeke, M. (2018c). Eloquent JavaScript, 3rd Edition (Third Edition). Amsterdam, Netherlands: Amsterdam University Press      
+G. (2020, March 5). getify/You-Dont-Know-JS. Retrieved June 13, 2020, from https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch4.md    
+MDN. (2020d, May 26). Block Scopes. Retrieved June 13, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/statements/block       
+MDN. (2020e, May 27). Function Scopes. Retrieved June 13, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function
