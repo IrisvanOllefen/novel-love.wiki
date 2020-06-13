@@ -26,5 +26,5 @@ A call stack is the place where the computer stores its context. Every time a fu
 
 ## Sources:
 
-[Eloquent JavaScript](https://eloquentjavascript.net/03_functions.html)                   
-[ryanmorr.com](http://ryanmorr.com/understanding-scope-and-context-in-javascript/)
+Haverbeke, M. (2018a). Eloquent JavaScript, 3rd Edition (Third Edition, Vol. 2018). Amsterdam, Netherlands: Amsterdam University Press.
+Morr, R. (2013, August 16). Understanding Scope and Context in JavaScript | Ryan Morr. Retrieved June 13, 2020, from http://ryanmorr.com/understanding-scope-and-context-in-javascript/
