@@ -29,5 +29,4 @@ function func1() {
 ```
 
 ## Sources:
-[MDN on Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)                        
 [Fun Fun Function on Closures](https://www.youtube.com/watch?v=CQqwU2Ixu-U)        
