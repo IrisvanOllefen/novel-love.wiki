@@ -40,6 +40,24 @@ console.log(person2); // returns ERROR, person2 is not defined
 }
 ```
 
+### How did I incorporate this?
+
+I have mainly used function/local scopes in my code, and sometimes this also incorporates a block scope. I did this to contain a good overview of my code. There were also sometimes things that I had to call outside of a function, those were obviously placed in the global scope.
+
+An example of this from my own code:
+``` javascript
+app.get("/edit-profile", async (req, res) => { // local scope
+  if (!req.user) { // block scope inside local scope
+    res.redirect("/"); // block scope 
+    return;
+  }
+  res.render("edit-profile", { // local scope inside local scope 
+    title: "Edit Profile Page", 
+    user: req.user, 
+  });
+});
+```
+
 ### Sources
 
 Haverbeke, M. (2018c). Eloquent JavaScript, 3rd Edition (Third Edition). Amsterdam, Netherlands: Amsterdam University Press      
