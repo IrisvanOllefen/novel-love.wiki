@@ -4,4 +4,4 @@ __Frontend Assessment 1__
 - [Closure](https://github.com/IrisvanOllefen/novel-love/wiki/Closure)
 - [Context](https://github.com/IrisvanOllefen/novel-love/wiki/Context)
 - [Hoisting](https://github.com/IrisvanOllefen/novel-love/wiki/Hoisting)
-- [Progressive Enhancement](https://github.com/IrisvanOllefen/novel-love/wiki/Progressive-Enhancement)
+- [Progressive Enhancement - Desk Research](https://github.com/IrisvanOllefen/novel-love/wiki/Progressive-Enhancement)
