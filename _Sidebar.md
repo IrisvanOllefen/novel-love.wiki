@@ -5,3 +5,4 @@ __Frontend Assessment 1__
 - [Context](https://github.com/IrisvanOllefen/novel-love/wiki/Context)
 - [Hoisting](https://github.com/IrisvanOllefen/novel-love/wiki/Hoisting)
 - [Progressive Enhancement - Desk Research](https://github.com/IrisvanOllefen/novel-love/wiki/Progressive-Enhancement)
+- [Progressive Enhancement - Applied](https://github.com/IrisvanOllefen/novel-love/wiki/Progressive-Enhancement---In-My-Code)
