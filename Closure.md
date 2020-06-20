@@ -30,8 +30,20 @@ function func1() {
 
 ### In My Own Code
 
-I did not really deal with a lot of closure in my code. I don't think that is a bad thing. I think the example above makes it quite clear, I understand how it works, but I just did not really have to use it in my own code.
+Because I use a lot of event listeners, there is always another function inside my 'bigger' function.
+**An example:**
+``` javascript
+document.querySelectorAll("form").forEach(function (element) {
+  element.addEventListener("submit", function (event) {
+    // adding submit event and function
+    changed = false; // if the form is submitted, the value of changed turns back in to false
+    console.log(event);
+  });
+});
+```
+As you can see above, I first have the line that tells the script that for each `"form"` element, the function with the parameter `element` should get used. And inside that function is an event listener, which has another function that tells it what to happen once, in this case, `"submit"` happens.           
 
+This happens multiple times in my code.
 
 ## Sources:
 Fun Fun Function. (2015, August 3). Closures - Part 5 of Functional Programming in JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=CQqwU2Ixu-U
