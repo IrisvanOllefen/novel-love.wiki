@@ -42,21 +42,7 @@ console.log(person2); // returns ERROR, person2 is not defined
 
 ### How did I incorporate this?
 
-I have mainly used function/local scopes in my code, and sometimes this also incorporates a block scope. I did this to contain a good overview of my code. There were also sometimes things that I had to call outside of a function, those were obviously placed in the global scope.
-
-An example of this from my own code:
-``` javascript
-app.get("/edit-profile", async (req, res) => { // local scope
-  if (!req.user) { // block scope inside local scope
-    res.redirect("/"); // block scope 
-    return;
-  }
-  res.render("edit-profile", { // local scope inside local scope 
-    title: "Edit Profile Page", 
-    user: req.user, 
-  });
-});
-```
+I had one variable named `changed` which was used in multiple functions, so I put that in the global scope so I could still call them in the function scopes. That is basically the only thing that immediately happens in the global scope, everything else happens inside of a local scope.
 
 ### Sources
 
