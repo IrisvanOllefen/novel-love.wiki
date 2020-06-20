@@ -1,4 +1,8 @@
-# Contents of this Wiki:
+# Welcome!
+
+## This Wiki Contains the following things:
+
+### Frontend Assessment:
 
 - [Scope](https://github.com/IrisvanOllefen/novel-love/wiki/Scope)
 - [Closure](https://github.com/IrisvanOllefen/novel-love/wiki/Closure)
